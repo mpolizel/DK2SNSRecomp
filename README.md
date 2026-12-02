@@ -81,6 +81,10 @@ reopens the setup window: press **Generate & rebuild**. Nothing is deleted;
 (saved in `update.ini`). Version 0.1.0 has no updater: update from it by hand
 once.
 
+The prompt shows what changed in the new version (its release notes) and
+offers **Update now**, **Skip this version** and **Later**. A skipped
+version is not offered again (it is saved in `update.ini`); the next one is.
+
 **Your saves are never lost or broken by an update.** In-game saves and save
 states made by any earlier release keep working in every later one. Before
 installing, the updater copies `build\saves\` to
@@ -125,6 +129,7 @@ git -C snesrecomp apply ../patches/snesrecomp-state-load-raster-reset.patch
 git -C snesrecomp apply ../patches/snesrecomp-v10-savestates.patch
 git -C snesrecomp apply ../patches/snesrecomp-x-rewind-hotkey.patch
 git -C snesrecomp apply ../patches/snesrecomp-x-rom-gate.patch
+git -C snesrecomp apply ../patches/snesrecomp-z-path-brackets.patch
 git -C recomp-ui apply ../patches/recomp-ui-host-toggle.patch
 ```
 
