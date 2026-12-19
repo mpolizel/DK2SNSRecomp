@@ -185,6 +185,7 @@ if(WIN32 AND SNESRECOMP_SETUP_HOST)
         menu/mods.cpp
         ${SNESRECOMP_ROOT}/runner/src/rom_identity.c
         ${SNESRECOMP_ROOT}/runner/src/sha1.c
+        ${SNESRECOMP_ROOT}/runner/src/sha256.c
         ${SNESRECOMP_ROOT}/runner/src/mod_runtime.cpp)
     set(_menu_rc "${CMAKE_CURRENT_BINARY_DIR}/DKC2Menu.rc")
     file(WRITE "${_menu_rc}.in"
